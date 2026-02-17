@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+input, button {
+    margin: 5px;
+    padding: 8px;
+}
+
+#chat-history, #exercises {
+    margin-top: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
